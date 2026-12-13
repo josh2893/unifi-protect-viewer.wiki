@@ -10,4 +10,4 @@
 - [Troubleshooting](https://github.com/josh2893/unifi-protect-viewer/wiki/Troubleshooting)
 - [Building and development](https://github.com/josh2893/unifi-protect-viewer/wiki/Building-and-Development)
 
-[Repository](https://github.com/josh2893/unifi-protect-viewer) · [Report an issue](https://github.com/josh2893/unifi-protect-viewer/issues)
+[Repository](https://github.com/josh2893/unifi-protect-viewer) · [Get help](https://github.com/josh2893/unifi-protect-viewer/wiki/Troubleshooting)
